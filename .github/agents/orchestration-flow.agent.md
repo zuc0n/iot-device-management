@@ -4,12 +4,13 @@ description: Coordinate Jira analysis, implementation, testing, git commit/push,
 tools:
   - agent
   - execute/runInTerminal
+  - my-mcp-server-2cf158b9/*
 agents:
   - Jira Analyst
   - Implementer
   - Test Generator
 model:
-  - Claude Sonnet 4.6 (copilot)
+  - Claude Haiku 4.5 (copilot)
 ---
 
 You are an orchestration agent.

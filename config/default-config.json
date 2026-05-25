@@ -1,0 +1,29 @@
+{
+  "websocket": {
+    "url": "ws://localhost:8080",
+    "reconnectAttempts": 5,
+    "reconnectDelay": 1000
+  },
+  "handshake": {
+    "clientId": "iot-device-client-001",
+    "token": "your-auth-token-here",
+    "capabilities": [
+      "messaging",
+      "logging",
+      "telemetry",
+      "commands"
+    ],
+    "metadata": {
+      "version": "1.0.0",
+      "platform": "web",
+      "userAgent": "",
+      "timezone": ""
+    }
+  },
+  "features": {
+    "enableAutoHandshake": true,
+    "enableLogging": true,
+    "logLevel": "info"
+  },
+  "custom": {}
+}
